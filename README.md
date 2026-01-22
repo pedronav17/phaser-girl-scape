@@ -14,6 +14,8 @@ This game must be served through a local server due to browser security restrict
 ### Using Python
 python -m http.server
 
+then open: 
+http://localhost:8000
 ---
 
 ## 🛠 Built With
@@ -116,3 +118,23 @@ Pedro Navarro
 ### 📄 License
 
 This project is licensed under the MIT License.
+
+⚠️ Important:
+All asset file names use lowercase letters.  
+This avoids issues on case-sensitive systems like GitHub Pages.
+
+
+## ▶ Play Online
+ 
+https://pedronav17.github.io/phaser-girl-scape/
+
+
+NOTES:
+
+This is my first public repository, and I decided to share it so it can serve as a guide for people who want to get started in game development using Phaser.
+
+If you want to make changes, please make sure that the images keep the same pixel dimensions as the original ones, and that the sprites are preferably the same size. This is important for correct collisions and visual consistency.
+
+In this game, the colliding objects are vehicles (a tractor and a car). Although the object was originally a bear in the code, I decided to replace it with a tractor for aesthetic reasons.
+
+I hope this project is useful to you, and I encourage you to keep learning and experimenting with game development!
